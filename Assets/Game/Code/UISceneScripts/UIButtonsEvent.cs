@@ -32,6 +32,10 @@ public class UIButtonsEvent : MonoBehaviour
 
     public void Exit()
     {
+#if UNITY_WEBGL
+        Screen.fullScreen = false;
+#else
         Application.Quit();
+#endif
     }
 }

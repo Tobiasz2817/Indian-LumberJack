@@ -34,6 +34,7 @@ public class SoundsManager : MonoBehaviour
                 audioPlayer = source;
             }
         }
+        isPause = !GameManager.playSounds;
         DontDestroyOnLoad(gameObject);
         InvokeRepeating(nameof(PlayMelodies),1f,1f);
     }
